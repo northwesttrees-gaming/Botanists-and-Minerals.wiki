@@ -1,4 +1,4 @@
-Welcome to the Botanists-and-Minerals wiki!
+Welcome to the Botanists and Minerals wiki!
 
 # Blocks
 - Grindstones
