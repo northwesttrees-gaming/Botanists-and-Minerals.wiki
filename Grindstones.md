@@ -53,4 +53,4 @@ The crafting recipes require the following resources:
 - 1.0.0
   - Added grindstone blocks for Andesite, Diorite, Granite and Stone.
   - Added custom crafting recipes
-  - Added Grindstone block vanilla crafting recipes.
+  - Added vanilla Grindstone crafting recipes.
