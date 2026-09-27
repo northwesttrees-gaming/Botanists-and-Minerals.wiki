@@ -3,7 +3,7 @@ Smelters are the final stage of crop processing. They convert [Compacted Crop Du
   
 A Smelter takes 60 ticks (3 seconds) to process one item.
 
-# 📚 Game Rules
+# ✅ Game Rules
 The Smelter includes game rules that allow modpack creators and server owners to configure how much Compacted Crop Dust is required to produce one corresponding vanilla resource.  
   
 By default, each crop type requires 1 Compacted Crop Dust to produce its corresponding vanilla resource.
