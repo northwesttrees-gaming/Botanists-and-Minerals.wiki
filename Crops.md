@@ -168,7 +168,7 @@ Most Ore Crops are inspired by real-world crops and flowers. Their names general
 | Quash | Squash | Quarts + Squash |
 | Debage | Cabbage | Debris + Cabbage | 
 
-# 📃 History
+# 🕒 History
 - 1.0.0
   - Added Carbon Lily crop
   - Added Cuprum crop
