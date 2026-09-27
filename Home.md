@@ -12,5 +12,5 @@ Welcome to the Botanists and Minerals wiki!
 - [Raw Crops](https://github.com/northwesttrees-gaming/Botanists-and-Minerals/wiki/Raw-Crops)
 
 # Miscellaneous
-- Game Rules
+- [Game Rules](https://github.com/northwesttrees-gaming/Botanists-and-Minerals/wiki/Game-Rules)
 - Trades
