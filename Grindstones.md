@@ -1,14 +1,14 @@
-# Overview
+# 💭 Overview
 Grindstones are the first stage in processing raw crop products into refined Crop Dust. The resulting dust can then be further processed during the next stage.  
   
 A Grindstone takes 60 ticks (3 seconds) to process one raw crop. Since 9 Crop Dust are required to produce one Compacted Crop Dust, it takes a total of 540 ticks (27 seconds) to process enough dust for one Compacted Crop Dust block.
 
-# Redstone
+# ⚙️ Redstone
 Grindstones support automation using Hoppers:
 - Hoppers connected to the top or sides can insert raw crop products into the input slot.
 - Hoppers connected to the bottom can extract processed products from the output slot.
 
-# Recipes
+# ⚒️ Recipes
 There are four variants of the Grindstone. Each variant functions identically, with the only difference being its texture. No variant provides any additional bonuses or advantages over the others.
 
 The crafting recipes require the following resources:
@@ -49,7 +49,7 @@ The crafting recipes require the following resources:
 | Stone | 1 | botanists_and_minerals:stone |
 | Planks | 5 | minecraft:planks |
 
-# History
+# 🕒 History
 - 1.0.0
   - Added grindstone blocks for Andesite, Diorite, Granite and Stone.
   - Added custom crafting recipes for crop dust.
