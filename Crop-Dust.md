@@ -1,7 +1,7 @@
-# Overview
+# 💭 Overview
 Crop Dust is produced by grinding [Raw Crops](https://github.com/northwesttrees-gaming/Botanists-and-Minerals/wiki/Raw-Crops) using the [Grindstone](https://github.com/northwesttrees-gaming/Botanists-and-Minerals/wiki/Grindstones) crafting station.
 
-# Types
+# 📃 Types
 There are 10 types of Crop Dust that can be produced, with each type corresponding to a vanilla ore resource:
 
 - Carbon Lily Dust
@@ -15,10 +15,10 @@ There are 10 types of Crop Dust that can be produced, with each type correspondi
 - Quash Dust
 - Debage Dust
 
-# Processing
+# ⚙️ Processing
 Crop Dust can be processed into [Compacted Crop Dust](https://github.com/northwesttrees-gaming/Botanists-and-Minerals/wiki/Compacted-Crop-Dust) using the [Compactor](https://github.com/northwesttrees-gaming/Botanists-and-Minerals/wiki/Compactor) crafting station.
 
-# History
+# 🕒 History
 - 1.0.0
   - Added Carbon Lily Dust
   - Added Cuprum Dust
