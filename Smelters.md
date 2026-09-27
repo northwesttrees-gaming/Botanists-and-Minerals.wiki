@@ -1,7 +1,12 @@
 # About
-Smelters are the final stage of crop processing. They convert Compacted Crop Dust into their corresponding vanilla resource items. 
+Smelters are the final stage of crop processing. They convert [Compacted Crop Dust](https://github.com/northwesttrees-gaming/Botanists-and-Minerals/wiki/Compacted-Crop-Dust) into their corresponding vanilla resource items. 
   
 A Smelter takes 60 ticks (3 seconds) to process one item.
+
+# Game Rules
+The Smelter includes game rules that allow modpack creators and server owners to configure how much Compacted Crop Dust is required to produce one corresponding vanilla resource.  
+  
+By default, each crop type requires 1 Compacted Crop Dust to produce its corresponding vanilla resource.
 
 # Redstone
 Smelters support automation using Hoppers:
@@ -57,3 +62,4 @@ The crafting recipes require the following resources:
   - Added smelter blocks for Andesite, Diorite, Granite and Stone.
   - Added custom crafting recipe for ore products.
   - Added vanilla Smelter crafting recipes.
+  - Added game rules to control how many compacted crop blocks intake.
