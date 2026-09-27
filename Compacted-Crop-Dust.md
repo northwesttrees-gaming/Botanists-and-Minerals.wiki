@@ -1,7 +1,7 @@
-# Overview
+# 💭 Overview
 Compacted Crop Dust is produced by processing [Crop Dust](https://github.com/northwesttrees-gaming/Botanists-and-Minerals/wiki/Crop-Dust) using the [Compactor](https://github.com/northwesttrees-gaming/Botanists-and-Minerals/wiki/Compactor) crafting station.
 
-# Types
+# 📃 Types
 There are 10 unique types of Compacted Crop Dust, with each type corresponding to a vanilla ore resource:
 
 - Compacted Carbon Lily Dust
@@ -15,10 +15,10 @@ There are 10 unique types of Compacted Crop Dust, with each type corresponding t
 - Compacted Quash Dust
 - Compacted Debage Dust
 
-# Processing
+# ⚙️ Processing
 Compacted Crop Dust can be processed into its corresponding vanilla resource using the [Smelter](https://github.com/northwesttrees-gaming/Botanists-and-Minerals/wiki/Smelters) crafting station.
 
-# History
+# 🕒 History
 - 1.0.0
   - Added Compacted Carbon Lily Dust
   - Added Compacted Cuprum Dust
