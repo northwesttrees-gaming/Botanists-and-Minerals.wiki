@@ -13,4 +13,4 @@ Welcome to the Botanists and Minerals wiki!
 
 # ⚙️ Miscellaneous
 - [Game Rules](https://github.com/northwesttrees-gaming/Botanists-and-Minerals/wiki/Game-Rules)
-- Trades
+- [Trades](https://github.com/northwesttrees-gaming/Botanists-and-Minerals/wiki/Trades)
