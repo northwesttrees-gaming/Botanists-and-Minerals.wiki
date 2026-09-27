@@ -44,7 +44,7 @@ Valid values range from 1 to 64, with each game rule set to 1 by default.
 - bamQuatzCompactedDustCost
 - bamAncientDebrisCompactedDustCost
 
-# History
+# 🕒 History
 - 1.0.0
   - Added Seed Distribution game rule settings.
   - Added Smelter Crafting Count game rule settings.
