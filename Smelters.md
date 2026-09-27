@@ -1,15 +1,17 @@
 # About
-Smelters are the last stage in processing raw crop products into resources. A Smelter takes 640 ticks (32 seconds) to process one raw product.
+Smelters are the final stage of crop processing. They convert Compacted Crop Dust into their corresponding vanilla resource items. 
+  
+A Smelter takes 60 ticks (3 seconds) to process one item.
 
 # Redstone
-Smelters supports automation using Hoppers:
-- Hoppers connected to the top or sides can insert raw products into the input slot.
-- Hoppers connected to the bottom can extract processed products from the output slot.
+Smelters support automation using Hoppers:
+- Hoppers connected to the top or sides can insert Compacted Crop Dust into the input slot.
+- Hoppers connected to the bottom can extract processed items from the output slot.
 
 # Recipes
-There are four variants of the Smelters. Each variant functions identically, with the only difference being its texture. No variant provides any additional bonuses or advantages.
-
-The crafting recipe requires the following resources:
+There are four variants of the Smelter. Each variant functions identically, with the only difference being its texture. No variant provides any additional bonuses or advantages over the others.  
+  
+The crafting recipes require the following resources:
 
 ### Andesite Smelter Recipe
 <img width="704" height="308" alt="andesite_smelter_recipe" src="https://github.com/user-attachments/assets/5b540cca-65b1-4b2e-839b-fcb9ee5154a3" />
@@ -46,3 +48,9 @@ The crafting recipe requires the following resources:
 | Furnace | 1 | botanists_and_minerals:furnace |
 | Iron Ingot | 2 | c:ingots/iron |
 | Stone | 6 | botanists_and_minerals:stone |
+
+# History
+- 1.0.0
+  - Added smelter blocks for Andesite, Diorite, Granite and Stone.
+  - Added custom crafting recipe for ore products.
+  - Added vanilla Smelter crafting recipes.
