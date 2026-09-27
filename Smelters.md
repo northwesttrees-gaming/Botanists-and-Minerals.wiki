@@ -49,6 +49,9 @@ The crafting recipes require the following resources:
 | Iron Ingot | 2 | c:ingots/iron |
 | Stone | 6 | botanists_and_minerals:stone |
 
+# Trivia
+- The textures for the blocks are inspired by the blast furnace and the regular furnace in the vanilla game.
+
 # History
 - 1.0.0
   - Added smelter blocks for Andesite, Diorite, Granite and Stone.
