@@ -1,9 +1,9 @@
-# Overview
+# 💭 Overview
 Ore Crops are the main focus of the mod, providing a renewable way to obtain resources while maintaining a balanced progression system.  
   
 This page covers everything you need to know about obtaining Ore Crop seeds, growing your first crops, and getting started with ore farming.
 
-# Getting Seeds
+# 🌱 Getting Seeds
 The first step is to obtain seeds. In most cases, Ore Crop seeds have a chance to drop when mining their corresponding ore. In the case of Ancient Debris, however, seeds are obtained by smelting the block instead.
 
 ## Game Rules
@@ -61,7 +61,7 @@ Ore Crop seeds are affected by the Fortune enchantment. When a seed drop is succ
   
 Fortune can increase the number of seeds dropped based on the tool's enchantment level. With Fortune III, it is possible to obtain up to 4 seeds from a successful seed drop.
 
-# Crop Research
+# 📚 Crop Research
 Before Ore Crop seeds can be planted, their corresponding crops must first be researched through the Research Screen.  
   
 By default, pressing R will open the Research Screen, where crop research can be started. Each player has their own progression for research.  
@@ -89,7 +89,7 @@ Research times generally increase based on the rarity of the crop's correspondin
 
 Researching all Ore Crops will take a total of 7 hours and 35 minutes. This does not include the additional time required to obtain the seeds needed to begin each research process.
 
-# Planting Crops
+# 🌾 Planting Crops
 Ore Crops can be planted on any block included in the `botanists_and_minerals:farmland` block tag. By default, this tag only includes Farmland.
   
 Crops must also meet specific light level requirements before they can be planted. The required light level depends on whether the planting location can see the sky: 
@@ -99,7 +99,7 @@ Crops must also meet specific light level requirements before they can be plante
 
 The corresponding crop must also be researched before its seed can be planted, as described in the Crop Research section above. Players in Creative Mode can bypass this research requirement, while players in all other game modes must complete the required research before planting the crop.
 
-# Growing Crops
+# 🪴 Growing Crops
 Crops grow using Minecraft's random tick system. However, several additional factors and conditions can affect whether a crop grows and how quickly it progresses through its growth stages.  
   
 Every crop has 8 growth stages, ranging from 0 to 7, which are tracked using the age block state property. At the final stage (7), the crop is fully mature and will produce its raw crop product along with one seed when harvested. If a crop is harvested before reaching stage 7, it will only drop one seed.  
@@ -135,7 +135,7 @@ When Bone Meal is used, a random integer between 1 and 100 is generated. If the 
   
 This gives Bone Meal an exact 75% chance of successfully advancing the crop by one stage with each use.
 
-# Harvesting Crops
+# 🌽 Harvesting Crops
 Harvesting an Ore Crop will return the seed that was originally planted. If the crop has reached its final growth stage of 7, it will also drop its corresponding raw crop product. If harvested before reaching stage 7, only the seed will be returned.  
   
 The raw crop products that can be obtained from fully grown crops are listed below:  
@@ -153,7 +153,7 @@ The raw crop products that can be obtained from fully grown crops are listed bel
 
 Each raw crop product can be processed using a [Grindstone](https://github.com/northwesttrees-gaming/Botanists-and-Minerals/wiki/Grindstones) to produce its corresponding Crop Dust.
 
-# Crop Inspiration
+# 🎉 Trivia
 Most Ore Crops are inspired by real-world crops and flowers. Their names generally combine the resource they produce with the plant that inspired their design, although some use different naming conventions.
 | Crop | Inspiration | Naming |
 | --- | --- | --- |
@@ -168,7 +168,7 @@ Most Ore Crops are inspired by real-world crops and flowers. Their names general
 | Quash | Squash | Quarts + Squash |
 | Debage | Cabbage | Debris + Cabbage | 
 
-# History
+# 📃 History
 - 1.0.0
   - Added Carbon Lily crop
   - Added Cuprum crop
