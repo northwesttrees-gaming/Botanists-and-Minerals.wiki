@@ -1,7 +1,7 @@
-# Overview
+# 💭 Overview
 When a crop is harvested at its final growth stage of age 7, it will drop the raw crop product corresponding to that crop type.
 
-# Types
+# 📃 Types
 There are 10 unique Raw Crop types, each corresponding to one of the major mineral resources supported by the mod:
 
 - Raw Carbon Lily
@@ -15,10 +15,10 @@ There are 10 unique Raw Crop types, each corresponding to one of the major miner
 - Raw Quash
 - Raw Debage
 
-# Processing
+# ⚙️ Processing
 Raw Crops can be processed into [Crop Dust](https://github.com/northwesttrees-gaming/Botanists-and-Minerals/wiki/Crop-Dust) using a [Grindstone](https://github.com/northwesttrees-gaming/Botanists-and-Minerals/wiki/Grindstones).
 
-# History
+# 🕒 History
 - 1.0.0
   - Added Raw Carbon Lily
   - Added Raw Cuprum
