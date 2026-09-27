@@ -1,19 +1,19 @@
-# About
+# 💭 Overview
 Smelters are the final stage of crop processing. They convert [Compacted Crop Dust](https://github.com/northwesttrees-gaming/Botanists-and-Minerals/wiki/Compacted-Crop-Dust) into their corresponding vanilla resource items. 
   
 A Smelter takes 60 ticks (3 seconds) to process one item.
 
-# Game Rules
+# 📚 Game Rules
 The Smelter includes game rules that allow modpack creators and server owners to configure how much Compacted Crop Dust is required to produce one corresponding vanilla resource.  
   
 By default, each crop type requires 1 Compacted Crop Dust to produce its corresponding vanilla resource.
 
-# Redstone
+# ⚙️ Redstone
 Smelters support automation using Hoppers:
 - Hoppers connected to the top or sides can insert Compacted Crop Dust into the input slot.
 - Hoppers connected to the bottom can extract processed items from the output slot.
 
-# Recipes
+# ⚒️ Recipes
 There are four variants of the Smelter. Each variant functions identically, with the only difference being its texture. No variant provides any additional bonuses or advantages over the others.  
   
 The crafting recipes require the following resources:
@@ -54,10 +54,10 @@ The crafting recipes require the following resources:
 | Iron Ingot | 2 | c:ingots/iron |
 | Stone | 6 | botanists_and_minerals:stone |
 
-# Trivia
+# 🎉 Trivia
 - The textures for the blocks are inspired by the blast furnace and the regular furnace in the vanilla game.
 
-# History
+# 🕒 History
 - 1.0.0
   - Added smelter blocks for Andesite, Diorite, Granite and Stone.
   - Added custom crafting recipe for ore products.
