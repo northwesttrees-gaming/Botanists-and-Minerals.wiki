@@ -9,5 +9,5 @@ Welcome to the Botanists and Minerals wiki!
 - [Smelters](https://github.com/northwesttrees-gaming/Botanists-and-Minerals/wiki/Smelters)
 
 ## Items
-- Crop Dust
+- [Crop Dust](https://github.com/northwesttrees-gaming/Botanists-and-Minerals/wiki/Crop-Dust)
 - [Raw Crops](https://github.com/northwesttrees-gaming/Botanists-and-Minerals/wiki/Raw-Crops)
