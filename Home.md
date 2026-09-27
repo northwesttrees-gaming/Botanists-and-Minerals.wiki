@@ -1,17 +1,16 @@
 Welcome to the Botanists and Minerals wiki!
 
-# Pages
-## Blocks
+# Blocks
 - [Compacted Crop Dust](https://github.com/northwesttrees-gaming/Botanists-and-Minerals/wiki/Compacted-Crop-Dust)
 - [Compactor](https://github.com/northwesttrees-gaming/Botanists-and-Minerals/wiki/Compactor)
 - [Crops](https://github.com/northwesttrees-gaming/Botanists-and-Minerals/wiki/Crops)
 - [Grindstones](https://github.com/northwesttrees-gaming/Botanists-and-Minerals/wiki/Grindstones)
 - [Smelters](https://github.com/northwesttrees-gaming/Botanists-and-Minerals/wiki/Smelters)
 
-## Items
+# Items
 - [Crop Dust](https://github.com/northwesttrees-gaming/Botanists-and-Minerals/wiki/Crop-Dust)
 - [Raw Crops](https://github.com/northwesttrees-gaming/Botanists-and-Minerals/wiki/Raw-Crops)
 
-## Miscellaneous
+# Miscellaneous
 - Game Rules
 - Trades
