@@ -25,5 +25,5 @@ The crafting recipe requires the following resources:
 # History
 - 1.0.0
   - Added Compactor block
-  - Added custom crafting recipes for the compactor.
-  - Added Compactor vanilla crafting recipe.
+  - Added custom crafting recipes for compacted crop dust.
+  - Added vanilla Compactor crafting recipe.
