@@ -51,4 +51,12 @@ The mod also uses common tags `c:` and Minecraft tags when ever possible for eas
 - [ ] Prismarine Shards Crop
 - [ ] Prismarine Crystals Crop
 - [ ] Resin Clump Crop
+- [ ] Structures
+  - [ ] Greenhouse (Cold, Warm, and Hot variants)
+  - [ ] Ruins (Cold, Warm, Hot variants)
+  - [ ] Berried Stash Clues
+  - [ ] Berried Stash Loot
+- [ ] Items
+  - [ ] Mysterious Note
+  - [ ] Scroll of Clues
 - [ ] Mod Expansions & Addons
