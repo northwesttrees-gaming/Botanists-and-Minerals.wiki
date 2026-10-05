@@ -44,22 +44,35 @@ Below is a list of customization that can be done using Minecraft Game Rules.
 The mod also uses common tags `c:` and Minecraft tags when ever possible for easy customization from other mods.
 
 # Planned Features
-- [ ] Double blocks for Gorn and Irontail crops
-- [ ] Research System Rework
-- [ ] Flint Crop
-- [ ] Amethyst Crop
-- [ ] Glowstone Dust Crop
-- [ ] Prismarine Shards Crop
-- [ ] Prismarine Crystals Crop
-- [ ] Resin Clump Crop
-- Structures
-  - [ ] Ruins (Cold, Warm, Hot variants)
-  - [ ] Berried Stash Clues
-  - [ ] Berried Stash Loot
-- Items
-  - [ ] Mysterious Note
-  - [ ] Scroll of Clues
-  - [ ] Mindwipe Elixir
-- Mechanics
-  - [ ] Berried Stash Dangers
-- [ ] Mod Expansions & Addons
+
+## Research Rework - The Analyzer Update
+_Releases for 1.6.0 to 1.8.0 will focus on these changes._
+- [ ] Analyzer Block
+- [ ] Overhaul to the research system.
+- [ ] Migration to advancements for more control such as unlocking and locking.
+- [ ] Mindwipe Elixir to clear your research advancements.
+
+## Double Crops - The Tall Update
+_Releases for 1.9.0 to 1.11.0 will focus on these changes._
+- [ ] New mechanics for double crops.
+- [ ] Updates to Gorn and Irontail to double crops.
+- [ ] Double crop support for Fliato, Glowpper, Aqberry, and Resbean
+
+## New Crops - The Bonus Update
+_Releases for 1.12.0 to 1.14.0 will focus on these changes._
+- [ ] Flint crop named Fliato
+- [ ] Amethyst crop named Ametkin
+- [ ] Glowstone crop named Glowpper
+- [ ] Prismarine Crystals crop named Aqberry
+- [ ] Prismarine Shard crop named Aquachoke
+- [ ] Resin Clump crop named Resbean
+- [ ] And existing feature support for new crops.
+
+## Structures - The Explorers Update
+_Releases for 1.15.0 to 1.17.0 will focus on these changes._
+- [ ] Ruins (Cold, Warm, and Hot variants)
+- [ ] Berried Stash Clues
+- [ ] Berried Stash Loot
+- [ ] Mysterious Notes (Item)
+- [ ] Scroll of Clues (Item)
+- [ ] Berried Stash Dangers
