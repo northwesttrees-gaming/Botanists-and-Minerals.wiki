@@ -44,19 +44,22 @@ Below is a list of customization that can be done using Minecraft Game Rules.
 The mod also uses common tags `c:` and Minecraft tags when ever possible for easy customization from other mods.
 
 # Planned Features
-- [ ] Double blocks for Gorn and Irontail crops.
+- [ ] Double blocks for Gorn and Irontail crops
+- [ ] Research System Rework
 - [ ] Flint Crop
 - [ ] Amethyst Crop
 - [ ] Glowstone Dust Crop
 - [ ] Prismarine Shards Crop
 - [ ] Prismarine Crystals Crop
 - [ ] Resin Clump Crop
-- [ ] Structures
-  - [ ] Greenhouse (Cold, Warm, and Hot variants)
+- Structures
   - [ ] Ruins (Cold, Warm, Hot variants)
   - [ ] Berried Stash Clues
   - [ ] Berried Stash Loot
-- [ ] Items
+- Items
   - [ ] Mysterious Note
   - [ ] Scroll of Clues
+  - [ ] Mindwipe Elixir
+- Mechanics
+  - [ ] Berried Stash Dangers
 - [ ] Mod Expansions & Addons
