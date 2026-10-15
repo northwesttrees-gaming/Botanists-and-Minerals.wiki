@@ -5,6 +5,9 @@ This item is particularly useful for players who want to start fresh, such as es
   
 The Mindwipe Elixir can only be used to reset the player's own research progress. It cannot be applied to other players or used to reset their research.
 
+### Research
+Research can be done through the [Seed Analyzer](https://github.com/northwesttrees-gaming/Botanists-and-Minerals/wiki/Seed-Analyzer) block.
+
 # ⚒️ Recipes
 The crafting recipe requires the following resources:
 
