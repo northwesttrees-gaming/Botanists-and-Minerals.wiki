@@ -54,3 +54,6 @@ The crafting recipes require the following resources:
   - Added grindstone blocks for Andesite, Diorite, Granite and Stone.
   - Added custom crafting recipes for crop dust.
   - Added vanilla Grindstone crafting recipes.
+- 1.3.0
+  - Fixed block interaction while holding seeds.
+  - Fixed GUI progress bar sprites. 
