@@ -63,3 +63,6 @@ The crafting recipes require the following resources:
   - Added custom crafting recipe for ore products.
   - Added vanilla Smelter crafting recipes.
   - Added game rules to control how many compacted crop blocks intake.
+- 1.3.0
+  - Fixed block interaction while holding seeds.
+  - Fixed GUI progress bar sprites. 
