@@ -1,6 +1,7 @@
 Welcome to the Botanists and Minerals wiki!
 
-# 🌾 Blocks
+# 📃 Pages
+## 🌾 Blocks
 | Versions | Page |
 | --- | --- |
 | 1.0.0+ | [Compacted Crop Dust](https://github.com/northwesttrees-gaming/Botanists-and-Minerals/wiki/Compacted-Crop-Dust) |
@@ -10,20 +11,20 @@ Welcome to the Botanists and Minerals wiki!
 | 1.0.0+ | [Smelters](https://github.com/northwesttrees-gaming/Botanists-and-Minerals/wiki/Smelters) |
 | 1.6.0+ | [Seed Analyzer](https://github.com/northwesttrees-gaming/Botanists-and-Minerals/wiki/Seed-Analyzer) |
 
-# 💎 Items
+## 💎 Items
 | Versions | Page |
 | --- | --- |
 | 1.0.0+ | [Crop Dust](https://github.com/northwesttrees-gaming/Botanists-and-Minerals/wiki/Crop-Dust) |
 | 1.0.0+ | [Raw Crops](https://github.com/northwesttrees-gaming/Botanists-and-Minerals/wiki/Raw-Crops) |
 | 1.6.0+ | [Mindwipe Elixir](https://github.com/northwesttrees-gaming/Botanists-and-Minerals/wiki/Mindwipe-Elixir)
 
-# ⚙️ Miscellaneous
+## ⚙️ Miscellaneous
 | Versions | Page |
 | --- | --- |
 | 1.0.0+ | [Game Rules](https://github.com/northwesttrees-gaming/Botanists-and-Minerals/wiki/Game-Rules) |
 | 1.0.0+ | [Trades](https://github.com/northwesttrees-gaming/Botanists-and-Minerals/wiki/Trades) |
 
-# 📃 Other Pages
+## 📃 Other Pages
 - [Features](https://github.com/northwesttrees-gaming/Botanists-and-Minerals/wiki/Features)
 
 # 📜 Recent Changes
