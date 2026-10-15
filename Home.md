@@ -26,7 +26,8 @@ Welcome to the Botanists and Minerals wiki!
 # 📃 Other Pages
 - [Features](https://github.com/northwesttrees-gaming/Botanists-and-Minerals/wiki/Features)
 
-# Recent Changes:
+# 📜 Recent Changes
+Below is a list of recent changes to the mod!
 - [1.5.0 | NF 26.1.2 | Port Release](https://github.com/northwesttrees-gaming/Botanists-and-Minerals/releases/tag/1.5.0)
 - [1.4.0 | NF 1.21.8 | Port Release](https://github.com/northwesttrees-gaming/Botanists-and-Minerals/releases/tag/1.4.0)
 - [1.3.0 | NF 1.21.1 | Patch Release](https://github.com/northwesttrees-gaming/Botanists-and-Minerals/releases/tag/1.3.0)
