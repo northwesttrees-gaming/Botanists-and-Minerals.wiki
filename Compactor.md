@@ -27,3 +27,6 @@ The crafting recipe requires the following resources:
   - Added Compactor block
   - Added custom crafting recipes for compacted crop dust.
   - Added vanilla Compactor crafting recipe.
+- 1.3.0
+  - Fixed block interaction while holding seeds.
+  - Fixed GUI progres bar sprites.
