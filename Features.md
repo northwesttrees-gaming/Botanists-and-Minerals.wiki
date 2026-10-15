@@ -47,9 +47,9 @@ The mod also uses common tags `c:` and Minecraft tags when ever possible for eas
 
 ## Research Rework - The Analyzer Update
 _Releases for 1.6.0 to 1.8.0 will focus on these changes._
-- [ ] Analyzer Block
-- [ ] Overhaul to the research system.
-- [ ] Migration to advancements for more control such as unlocking and locking.
+- [x] Analyzer Block
+- [x] Overhaul to the research system.
+- [x] Migration to advancements for more control such as unlocking and locking.
 - [ ] Mindwipe Elixir to clear your research advancements.
 
 ## Double Crops - The Tall Update
