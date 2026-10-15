@@ -65,6 +65,8 @@ Fortune can increase the number of seeds dropped based on the tool's enchantment
 Before Ore Crop seeds can be planted, their corresponding crops must first be researched through the Research Screen.  
   
 By default, pressing R will open the Research Screen, where crop research can be started. Each player has their own progression for research.  
+  
+As of 1.6.0 the [Seed Analyzer](https://github.com/northwesttrees-gaming/Botanists-and-Minerals/wiki/Seed-Analyzer) is now used to open the Research menu.
 
 ## First Slot
 The first slot on the left side displays the required research item needed to begin researching the selected crop in the Research Tree.
