@@ -47,7 +47,7 @@ Valid values range from 1 to 64, with each game rule set to 1 by default.
 # 📘 Disable Crop Research 
 Added in 1.3.0 to allow servers and modpacks to disable crop research.
 
-### Tags
+## Game Rule Names
 - bamDisableCropResearch
 
 # 🕒 History
