@@ -138,7 +138,18 @@ This gives Bone Meal an exact 75% chance of successfully advancing the crop by o
 # 🌽 Harvesting Crops
 Harvesting an Ore Crop will return the seed that was originally planted. If the crop has reached its final growth stage of 7, it will also drop its corresponding raw crop product. If harvested before reaching stage 7, only the seed will be returned.  
   
-The raw crop products that can be obtained from fully grown crops are listed below:  
+As of version 1.6.0, Ore Crops support the Fortune enchantment, allowing players to obtain additional raw crop products from a single fully grown plant.  
+  
+To benefit from this mechanic, the player must be holding an item enchanted with Fortune I or higher in their main hand when harvesting the crop.  
+  
+| Fortune Level | 1 Item % | 2 Item % | 3 Item % | 4 Item % |
+| --- | --- | --- | --- | --- | 
+| 0 | 100.00% | 0.00% | 0.00% | 0.00% |
+| 1 | 50.00% | 50.00% | 0.00% | 0.00% |
+| 2 | 33.33% | 33.33% | 33.33% | 0.00% |
+| 3 | 25.00% | 25.00% | 25.00% | 25.00% |
+
+The raw crop products that can be obtained from fully grown crops are listed below:
 
 - Raw Carbon Lily
 - Raw Cuprum
@@ -184,3 +195,13 @@ Most Ore Crops are inspired by real-world crops and flowers. Their names general
   - Added harvesting and drop mechanics.
   - Added research and planting mechanics.
   - Added game rules to control seed chances when smelting or mining ores.
+- 1.3.0
+  - Fixed some crops not dropping.
+  - Fixed research bypass issue when placeing blocks on side faces.
+- 1.6.0
+  - Fixed seed planting sound issue on 1.21.1.
+  - Research now uses advancements
+  - Added advancements for each crop's rsearch.
+  - Added auto research converting system from older versions.
+  - 1 to 4 raw items drop when crops harvested with fortune.
+  - Removed Research Keybind
