@@ -50,7 +50,7 @@ _Releases for 1.6.0 to 1.8.0 will focus on these changes._
 - [x] Analyzer Block
 - [x] Overhaul to the research system.
 - [x] Migration to advancements for more control such as unlocking and locking.
-- [ ] Mindwipe Elixir to clear your research advancements.
+- [x] Mindwipe Elixir to clear your research advancements.
 
 ## Double Crops - The Tall Update
 _Releases for 1.9.0 to 1.11.0 will focus on these changes._
