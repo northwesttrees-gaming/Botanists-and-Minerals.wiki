@@ -44,7 +44,15 @@ Valid values range from 1 to 64, with each game rule set to 1 by default.
 - bamQuatzCompactedDustCost
 - bamAncientDebrisCompactedDustCost
 
+# Disable Crop Research 
+Added in 1.3.0 to allow servers and modpacks to disable crop research.
+
+### Tags
+- bamDisableCropResearch
+
 # 🕒 History
 - 1.0.0
   - Added Seed Distribution game rule settings.
   - Added Smelter Crafting Count game rule settings.
+- 1.3.0
+  - Added game rule to bypass research.
