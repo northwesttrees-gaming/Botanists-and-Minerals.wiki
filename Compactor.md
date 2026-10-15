@@ -29,4 +29,4 @@ The crafting recipe requires the following resources:
   - Added vanilla Compactor crafting recipe.
 - 1.3.0
   - Fixed block interaction while holding seeds.
-  - Fixed GUI progres bar sprites.
+  - Fixed GUI progress bar sprites. 
