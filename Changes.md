@@ -2,19 +2,40 @@
 A list of upcoming and past changes can be found on this page.
 
 # 🏗️ Upcoming Changes
+## ➡️ 1.9.0, 1.10.0 and 1.11.0
+### Added
+- [ ] New mechanics for double crops.
+- [ ] Updates to Gorn and Irontail to double crops.
+- New Crops
+  - [ ] Fliato - Double Crop (Flint + Potato)
+  - [ ] Glowwpper - Double Crop (Glowstone + Pepper)
+  - [ ] Aqberry - Double Crop (Aqua + Berry)
+  - [ ] Resbean - Double Crop (Resin + Bean)
+  - [ ] Ametkin - Single Crop (Amethyst + Pumpkin)
+  - [ ] Aquachoke - Single Crop (Aqua + Artichoke)
+
+# ⭐ Past Changes
+## ➡️ 1.8.0 | NeoForge 26.1.2
+Using MCreator 2026.1 NeoForge 26.1.2
+### Added
+- Ported from 1.7.0 to NEoForge 26.1.2
+
+## ➡️ 1.7.0 | NeoForge 1.21.8
+Using MCreator 2026.1 NeoForge 1.21.8
+### Added
+- Ported from 1.6.0 to NEoForge 1.21.8
+- Added Pale Oak Seed Analyzer
+
 ## ➡️ 1.6.0 | NeoForge 1.21.1
 Using MCreator 2026.1 NeoForge 1.21.1
 ### Added
-- [x] Research now uses advancements.
-- [x] Added auto research converting system for older versions.
-- [x] Added advancements for each crop research type.
-- [x] Added fortune enchantment support when harvesting crops.
+- Research now uses advancements.
+- Added auto research converting system for older versions.
+- Added advancements for each crop research type.
+- Added fortune enchantment support when harvesting crops.
 ### Fixes
-- [x] Fixed seed planting sound issue on 1.21.1
+- Fixed seed planting sound issue on 1.21.1
 
-
-
-# ⭐ Past Changes
 ## ➡️ 1.5.0 | NeoForge 26.1.2
 Using MCreator 2026.2 NeoForge 26.1.2
 ### Changes
