@@ -197,11 +197,11 @@ Most Ore Crops are inspired by real-world crops and flowers. Their names general
   - Added game rules to control seed chances when smelting or mining ores.
 - 1.3.0
   - Fixed some crops not dropping.
-  - Fixed research bypass issue when placeing blocks on side faces.
-- 1.6.0
+  - Fixed research bypass issue when placing blocks on side faces.
+- 1.6.0 
   - Fixed seed planting sound issue on 1.21.1.
   - Research now uses advancements
-  - Added advancements for each crop's rsearch.
+  - Added advancements for each crop's research.
   - Added auto research converting system from older versions.
   - 1 to 4 raw items drop when crops harvested with fortune.
   - Removed Research Keybind
